@@ -6,8 +6,8 @@ machine:
   git_https: True
 
 test:
-  esmf_branch: [develop]
-  nuopc_branch: [develop]
+  esmf_branch: [release/9.0.0]
+  nuopc_branch: [release/9.0.0]
   filter:
     compiler: [llvm]
     mpi:      [openmpi]
