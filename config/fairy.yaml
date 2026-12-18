@@ -13,8 +13,8 @@ machine:
   head_node_name: null
 
 test:
-  esmf_branch: [release/9.0.0]
-  nuopc_branch: [release/9.0.0]
+  esmf_branch: [v9.0.0]
+  nuopc_branch: [v9.0.0]
 
 #  filter:
 #    compiler: [nag]

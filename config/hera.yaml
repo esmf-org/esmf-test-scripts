@@ -9,8 +9,8 @@ machine:
     tasks_per_node: 40
 
 test:
-  esmf_branch: [release/9.0.0, develop]
-  nuopc_branch: [release/9.0.0, develop]
+  esmf_branch: [v9.0.0, develop]
+  nuopc_branch: [v9.0.0, develop]
 
 #  filter:
 #    compiler: [gfortran]
